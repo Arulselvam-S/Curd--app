@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login | Todo App</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script defer src="main.js"></script>
+</head>
+<body class="auth-bg">
+  <nav class="navbar">
+    <div class="nav-brand">📝 TodoApp</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="login.html" class="active">Login</a></li>
+      <li><a href="register.html">Register</a></li>
+    </ul>
+  </nav>
+
+  <div class="auth-container">
+    <h1>Login</h1>
+    <form class="auth-form" id="login-form">
+      <div class="input-group">
+        <span class="input-icon">📧</span>
+        <input type="email" id="login-email" placeholder="Email" required/>
+      </div>
+      <div class="input-group">
+        <span class="input-icon">🔒</span>
+        <input type="password" id="login-password" placeholder="Password" required/>
+      </div>
+      <button type="submit" class="auth-btn">Login</button>
+    </form>
+    <div class="auth-link">
+      Don't have an account? <a href="register.html">Register</a>
+    </div>
+    <div class="auth-message" id="login-message"></div>
+  </div>
+</body>
+</html>
+
